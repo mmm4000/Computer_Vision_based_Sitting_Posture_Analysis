@@ -1,0 +1,11 @@
+{
+    "pca_num": 55,
+    "classifier_type": "KNeighborsClassifier",
+    "params": {
+        "kneighborsclassifier__n_neighbors": 16,
+        "kneighborsclassifier__weights": "distance",
+        "kneighborsclassifier__p": 1,
+        "kneighborsclassifier__leaf_size": 43,
+        "kneighborsclassifier__algorithm": "kd_tree"
+    }
+}

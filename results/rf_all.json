@@ -1,0 +1,13 @@
+{
+    "pca_num": 93,
+    "classifier_type": "RandomForestClassifier",
+    "params": {
+        "n_estimators": 1500,
+        "max_depth": 22,
+        "min_samples_split": 6,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt",
+        "bootstrap": false,
+        "class_weight": "balanced"
+    }
+}

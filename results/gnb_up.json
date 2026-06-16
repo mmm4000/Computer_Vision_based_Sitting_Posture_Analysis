@@ -1,0 +1,7 @@
+{
+    "pca_num": 58,
+    "classifier_type": "GaussianNB",
+    "params": {
+        "gaussiannb__var_smoothing": 1.7670169402947963e-10
+    }
+}

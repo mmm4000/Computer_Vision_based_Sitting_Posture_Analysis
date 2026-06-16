@@ -1,0 +1,13 @@
+{
+    "pca_num": 48,
+    "classifier_type": "SVC",
+    "params": {
+        "svc__C": 0.023114394194486354,
+        "svc__kernel": "poly",
+        "svc__gamma": 0.07690197767138753,
+        "svc__shrinking": false,
+        "svc__class_weight": null,
+        "svc__degree": 2,
+        "svc__coef0": 1.8423926520046727
+    }
+}
